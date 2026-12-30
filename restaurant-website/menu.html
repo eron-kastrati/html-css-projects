@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Table | Our Menu</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+    <img src="images/logo.svg" alt="Green Table Logo" class="profile-logo">
+    Green Table
+</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="menu.html" class="active">Menu</a></li>
+                <li><a href="reservations.html">Reservations</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1>Our Menu</h1>
+        
+        <!-- butonat per filtrim me js -->
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-target="all">All</button>
+            <button class="filter-btn" data-target="mains">Mains</button>
+            <button class="filter-btn" data-target="desserts">Desserts</button>
+        </div>
+
+        <!-- Grid Layout per menu -->
+        <div class="menu-container">
+            <div class="menu-item" data-category="mains">
+                <img src="images/steak.svg" alt="Steak with potatoes">
+                <div class="menu-item-info">
+                    <h3>Premium Ribeye Steak</h3>
+                    <p class="price">$29.99</p>
+                    <p>Juicy grilled steak served with garlic butter and crispy potatoes.</p>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="mains">
+                <img src="images/pasta.svg" alt="Pasta">
+                <div class="menu-item-info">
+                    <h3>Truffle Lobster Pasta</h3>
+                    <p class="price">$18.50</p>
+                    <p>Creamy pasta with parmesan, garlic, and lobster.</p>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="desserts">
+                <img src="images/cake.svg" alt="Lava Cake">
+                <div class="menu-item-info">
+                    <h3>Chocolate Lava Cake</h3>
+                    <p class="price">$8.50</p>
+                    <p>Rich chocolate cake with a warm, molten liquid center.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Green Table. School project by Eron Kastrati. Not a real restaurant.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

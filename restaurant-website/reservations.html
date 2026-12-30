@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Table | Book a Table</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+    <img src="images/logo.svg" alt="Green Table Logo" class="profile-logo">
+    Green Table
+</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="reservations.html" class="active">Reservations</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="form-section">
+            <h1>Book A Table</h1>
+            <p>Please fill out the form below to secure your reservation.</p>
+            
+            <!-- forma e rezervimit , i cili validohet me js-->
+            <form id="reservationForm">
+                <div class="form-group">
+                    <label for="resName">Full Name:</label>
+                    <input type="text" id="resName" required>
+                </div>
+                <div class="form-group">
+                    <label for="resDate">Date:</label>
+                    <input type="date" id="resDate" required>
+                </div>
+                <div class="form-group">
+                    <label for="resTime">Time Slot:</label>
+                    <select id="resTime" required>
+                        <option value="">-- Choose Time --</option>
+                        <option value="18:00">6:00 PM</option>
+                        <option value="19:30">7:30 PM</option>
+                        <option value="21:00">9:00 PM</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn">Confirm Booking</button>
+                
+                <!-- Div ku do shfaqet mesazhi dinamike js -->
+                <div id="formFeedback" class="feedback" role="status"></div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Green Table. School project by Eron Kastrati. Not a real restaurant.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
